@@ -1,6 +1,6 @@
 # Simple Golang Key-Value store inspired by redis
 
-A simple key-value store server inspired by redis using TCP persistenct connection
+A simple key-value store server inspired by redis using TCP persistent connection
 
 ## How to run
 ```sh
